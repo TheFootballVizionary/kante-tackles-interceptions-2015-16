@@ -1,0 +1,8 @@
+statsbombpy
+pandas
+numpy
+matplotlib
+mplsoccer
+requests
+Pillow
+jupyter
